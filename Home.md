@@ -1,7 +1,7 @@
 ## Project Manager
 * [[Vision and Scope]]
 * [[Project Plan]]
-* [[Requirement]]
+* [[Requirements]]
 * [[User Story]]
 
 
