@@ -1,6 +1,6 @@
 ## Vision and Scope
 Author:  Parima Sangsirakoup   
-Revised: 29-9-2024
+Revised: 29-09-2024
 
 ## Background
 
@@ -22,61 +22,37 @@ On the other side, business owners can manage their queues and keep track of upc
 </div>
 
 ## Vision
-
-For the KU community
-who want to conduct surveys and polls within the community,
-and who may wish to specify start/end dates for a survey or poll,
-our product is an easy to use web application that 
-provides ability to submit a choice on poll items,
-and view or modify one's choice any time during a polling period.
-
-Our product provides a simple web interface for creating polls,
-responding to polls, and allows everyone to see the results 
-of a poll or survey.
+The main users may be customers who wish to dine at popular restaurants although it is very busy. These people want to book a queue so their time will not be wasted when arriving. Not only that but also Business Owners may want to have a queue system for their business that can also manage the queue with specific settings they need.
 
 
-## Additional Detail
-
-The opening and closing dates for each poll/survey question are optional.  
-A question is not visible to web visitors before the opening date,
-and responding or modifying an existing response is not allowed after
-the closing date, but the poll/survey and results can be 
-viewed after the closing date.
 
 ## Alternative Solutions
 
-There are other free and paid web-based applications for conducting polls and surveys as described in the [Background](#background).
 Two such products are:
 
-* Google Forms - has several types of survey items including multiple choice, matrix, short answer, and free-form long answer. The form owner can manually enable/disable collecting responses and limit the scope to a Google organization (only for G-Suite customers), but cannot specify start/end dates.
 
-* Survey Monkey - has several types of survey items and limit poll dates, but free version has many limitations.
 
-## Main Features
+## Major Features
+**Major Features for Customer**
+1. Customers can obtain a queue and track its status on the website, but they cannot hold more than one queue at different places simultaneously.
+3. Customers will be able to see the places sorted by their location.
+4. Customers will receive a notification when their queue is almost up.
+5. Customers will be able to view information about their queue, including the number of people ahead in the queue.
 
-1. Poll or survey questions have multiple choices where the respondent chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified then a poll remains open indefinitely.
-2. Authenticated users can submit a response to any poll question during the polling period.
-3. A user can revisit a poll page to view his/her response, and can change it during the polling period.
-4. No responses or change to a response are allowed after a poll's end date.
-5. Poll questions are not visible before a poll's starting date.
-6. Anyone can view the results of a poll question at any time after the starting date, but only authorized users can vote for a poll. 
-7. The application will be portable with a simple installation procedure.
+**Major Features for Business Owner**
+1. They can be verified and have their business on our website for other customers to appoint the queue.
+2. They can have personalized templates for their own business queuing system.
+3. They can manage their queue, including deleting customers who are late.
+
 
 ## Optional Features For Staged Release
 
 These features will not be in the initial release, but may be added to future releases.
 
-1. Any authorized person can create poll or survey questions with multiple choices and a specified start and end date (the polling period). These date are optional; if not specified then a poll remains open indefinitely.
-2. Other poll item formats, such as linear scale (e.g. 1-5), ability to select multiple responses, or short answer poll questions.
-3. Use OAuth for authentication as an alternative to username and password.
+1. Customer will be able to get the queue with the business owner.
 
 ## Features Not To Be Implemented
-
-1. Limiting responses based on IP address or a list of allowed usernames or email addresses.
-2. User interface for adding "users" with username and password. The framework provides two mechanisms for this:
-   - admin interface to add users and passwords
-   - a data import function that can import user data from a JSON or CSV file
-
+1. Estimate time: The website will not be able to estimate the time waiting for the queue    because it’s business insights and we do not have enough data to estimate.
 
 ## References
 
