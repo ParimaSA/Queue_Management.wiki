@@ -1,12 +1,11 @@
-## Project Plan
-# KU Polls Project Plan 
+## Project Manager Project Plan 
 
 Author: Parima Sangsirakoup   
 Revised: 08-09-2024
 
 ## Statement of Work
 
-The project will produce a web application for conducting polls and surveys that satisfies 
+The project will produce a web application for managing queue that satisfies 
 the requirements as specified in [[Requirements]].  The application will be written in Python and runnable
 on Windows, Linux, or MacOS hosts containing the required software.
 
@@ -21,7 +20,8 @@ Project documents and technical documents are stored in the project wiki on Gith
 Project documents include:
 - [[Project Plan]]
 - [[Requirements]]
-- [[Vision and Scope]] statement
+- [[Vision and Scope]]
+- [[User Story]]
 
 Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration. 
 
