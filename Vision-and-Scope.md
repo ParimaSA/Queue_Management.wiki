@@ -49,7 +49,7 @@ Two such products are:
 
 These features will not be in the initial release, but may be added to future releases.
 
-1. Customer will be able to get the queue with the business owner.
+1. Customer will be able to walk in and get the queue.
 
 ## Features Not To Be Implemented
 1. Estimate time: The website will not be able to estimate the time waiting for the queue    because it’s business insights and we do not have enough data to estimate.
