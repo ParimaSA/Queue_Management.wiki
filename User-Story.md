@@ -10,6 +10,6 @@ ID | User Story
 6 | As a hospital administrator, I want to analyze patient flow and queue data, so that I can identify bottlenecks and improve overall service efficiency.
 7 | As a patient with a busy schedule, I want to check in for my appointment online, so that I can minimize my waiting time at the hospital.
 8 | As a hospital patient, I want to receive a text message when it’s my turn for an appointment, so I can arrive just in time and avoid waiting unnecessarily.
-9 | As a hospital patient, I want to receive a text message when it’s my turn for an appointment, so I can arrive just in time and avoid waiting unnecessarily.
-10 | As a hospital patient, I want to receive a text message when it’s my turn for an appointment, so I can arrive just in time and avoid waiting unnecessarily.
+9 | As a customer, I want to be able to reschedule or cancel my queue booking, so I can make adjustments without hassle.
+10 | As a staff member responsible for managing queues, I want the system to automatically notify customers when their table is ready, so I can focus on serving customers.
 </div>
