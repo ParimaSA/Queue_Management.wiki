@@ -8,5 +8,6 @@ ID | User Story
 4 | As a restaurant owner who has different sizes of tables, I want to manage queues based on table size so that their queues can be managed independently.
 5 | As a business owner who has staff running the queue that might make mistakes in managing, such as skipping or miscalling customers, I want to be able to manage the queue more accurately so that my customers receive timely and correct service
 6 | As a hospital administrator, I want to analyze patient flow and queue data, so that I can identify bottlenecks and improve overall service efficiency.
+7 | As a patient with a busy schedule, I want to check in for my appointment online, so that I can minimize my waiting time at the hospital.
 
 </div>
