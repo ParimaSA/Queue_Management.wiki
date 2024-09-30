@@ -29,7 +29,7 @@ The main users may be customers who wish to dine at popular restaurants although
 ## Alternative Solutions
 
 Two such products are:
-
+1. QueQ: This mobile application allows users to book a queue for their places. In order for user to book a queue, they need to download an app.
 
 
 ## Major Features
