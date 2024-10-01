@@ -41,17 +41,19 @@ Each iteration starts on Monday and ends on Sunday.
 - *Github Flow* is used to manage code. 
   - For each iteration and person a new branch is created from `main` and work is committed to that branch.
   - At the end of the iteration, after the work is tested a Pull Request is opened to initiate a final review.  
-  - When the work is satisfactory, the branch is merge into `main` and the Pull Request is closed. 
-- Defects and other issues are recorded in a Github *Issue Tracker*.
+  - When the work is satisfactory, the branch is merged into `main` and the Pull Request is closed. 
+- Defects and other issues are recorded in a GitHub *Issue Tracker*.
 
+## Communication
+-Every Sunday, we will have an online meeting to review the process done in this iteration.
 
 ## Technology and Tools
 - The application is written in Python using the Django web framework.
-- Github for source code management, issue tracking, and automated testing.
+- GitHub for source code management, issue tracking, and automated testing.
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
 - Pycharm IDE for coding and running tests.
-- Line Application for communicating between members.
+- Line application for meetings between members.
 
 
 ## Timeline
