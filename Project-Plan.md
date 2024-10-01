@@ -45,16 +45,20 @@ Each iteration starts on Monday and ends on Sunday.
 - Defects and other issues are recorded in a GitHub *Issue Tracker*.
 
 ## Communication
--Every Sunday, we will have an online meeting to review the process done in this iteration.
+- Every Sunday, we will have an online meeting to review the process done in this iteration.
+- Weekly meeting with TA.
 
 ## Technology and Tools
 - The application is written in Python using the Django web framework.
+- React for front end.
 - GitHub for source code management, issue tracking, and automated testing.
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
 - Pycharm IDE for coding and running tests.
 - Line application for meetings between members.
 
+## Major Deliverables
+* First demo which will be deliverable on 28-29 October.
 
 ## Timeline
 
@@ -62,11 +66,13 @@ Each iteration starts on Monday and ends on Sunday.
 |:---------:|-------------------------|
 |     1     | Learn fundamentals of creating a web application. |
 |           | Write up inception documents. |
+|           | Create a domain model. |
+|           | Implement starter code. |
 
-First demo will be deliverable on 28-29 October.
 
 ### Milestones
 
 | Iteration | Milestone |
 |:---------:|-----------|
 |     1     | Domain model established and recorded in wiki as a UML diagram. |
+
