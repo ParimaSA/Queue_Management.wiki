@@ -59,8 +59,9 @@ Each iteration starts on Monday and ends on Sunday.
 |   Week    | Major Work and Features |
 |:---------:|-------------------------|
 |     1     | Learn fundamentals of creating a web application. |
-|           | Create domain model.|
+|           | Write up inception documents. |
 
+First demo will be deliverable on 28-29 October.
 
 ### Milestones
 
