@@ -1,4 +1,4 @@
-## Queue Management Project Plan 
+## Project Plan 
 
 Author: Parima Sangsirakoup   
 Revised: 29-09-2024
