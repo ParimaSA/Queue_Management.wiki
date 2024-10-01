@@ -1,4 +1,4 @@
-## Project Manager Project Plan 
+## Queue Management Project Plan 
 
 Author: Parima Sangsirakoup   
 Revised: 29-09-2024
