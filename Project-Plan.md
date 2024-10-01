@@ -1,6 +1,5 @@
 ## Project Plan 
 
-Author: Parima Sangsirakoup   
 Revised: 29-09-2024
 
 ## Statement of Work
