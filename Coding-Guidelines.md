@@ -1,22 +1,43 @@
 ## Coding Guidelines
 
-- how to name files and how to organize them
-- code formatting rules
-- coding rules
-   - naming convention for variables, functions, classes, interfaces, and more
-   - handling exceptions - don’t ignore exceptions
-   - when to raise an exception
-   - when to use logging?
-   - use assertions?
-   - use guard clauses instead of nested “if”?
-- do you require type hints?
-   - how much detail in type hints?
-- how to check coding style?
-   - For example, flake8, pylint, or ruff [code checking tools](https://cpske.github.io/ISP/code-quality/?authuser=1#style-checkers-and-static-analysis-tools)
-   - Does the project have a config file to customize flake8 or pylint? (Google has one for pylint)
-    use an code formatting tool to make it easy?
-        [Black](https://github.com/psf/black) the most famous code formatter
-        [Pyink](https://github.com/google/pyink) by Google
-        IDE code formatting. This maybe the easiest and IDE’s have plugins.
+**How to name files and how to organize them**
+  - Use descriptive snake_case for file names (e.g., user_profile.py, queue_manager.py).
+  - Tests should be in files prefixed with test_ (e.g., test_views.py, test_models.py).
+
+
+**Code Formatting Rules**
+
+|    Rule     |        Description         |
+|-------------|----------------------------|
+| Indentation | 4 spaces indentation level |
+| Line Length | Max 90 characters per line |
+| Blank Line  | - Two lines before top-level functions and class definitions. <br> - One line between methods inside classes.  <br> - One line at the end of file.|
+
+
+**Coding Rules**
+- Naming Convention 
+
+|       Type      |   Naming Convention |             Example             |
+|-----------------|---------------------|---------------------------------|
+|      Variable   | Use snake_case      | queue_number, reservation_list  |
+| Function/Method | Use snake_case      | add_queue, get_reservation      |
+|      Class      | Use PascalCase      | QueueManager, Reservation       |
+|     Constant    | Use ALL_CAPS        | MAX_QUEUES, DEFAULT_TIMEOUT     |
+
+- Handling Exceptions
+
+- When to raise an exception
+  - TO BE ADDED
+
+- When to use logging?
+
+| Log Level |    Situation   |    Example   |
+|-----------|----------------|--------------|
+
+
+- Type Hints : Add type hints to function signatures, class attributes, and return values where necessary.
+
+- How to check coding style? : Use code formatting tools [Pyink](https://github.com/google/pyink) by Google.
+
 
 - [Comments and comment style](https://cpske.github.io/ISP/code-quality/?authuser=1#documentation-in-code), especially method and class docstring comments.
