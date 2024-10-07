@@ -25,14 +25,18 @@
 |     Constant    | Use ALL_CAPS        | MAX_QUEUES, DEFAULT_TIMEOUT     |
 
 - Handling Exceptions
+  - When user try to go to page that does not exist, return HttpResponse404.
 
 - When to raise an exception
   - TO BE ADDED
 
-- When to use logging?
+- Logging
 
-| Log Level |    Situation   |    Example   |
-|-----------|----------------|--------------|
+| Log Level |     Situation     |      Format      |
+|-----------|-------------------|------------------|
+| Info      | - User login/logout <br> - Customer successfully reserve a queue <br> - Customer successfully get the queue | {user_id} from {ip_address} login/logout <br> {user_id} reserve queue at shop {shop_id} <br> {user_id} get queue at shop {shop_id}|
+| Exception |                   |                  |
+| Error     | - User try to login with incorrect username/password | {user_id} from {ip_address} failed to login |
 
 
 - Type Hints : Add type hints to function signatures, class attributes, and return values where necessary.
