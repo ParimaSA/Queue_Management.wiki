@@ -20,6 +20,7 @@ Project documents include:
 - [[Project Plan]]
 - [[Requirements]]
 - [[Vision and Scope]]
+- [[Domain Model]]
 - [[User Story]]
 
 Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration. 
