@@ -44,4 +44,20 @@
 - How to check coding style? : Use code formatting tools [Pyink](https://github.com/google/pyink) by Google.
 
 
-- [Comments and comment style](https://cpske.github.io/ISP/code-quality/?authuser=1#documentation-in-code), especially method and class docstring comments.
+- Comments and comment style
+  - Comment
+    - Use comments to explain why and details that are not obvious from the code.
+    - Don’t explain “what” or “how” that is evident from the code itself.
+  - Docstring: Add docstring to every class and method with this format.
+
+```
+def average(values: Collection[float|int]) -> float:
+    """Compute the arithmetic average of a collection of values.
+
+    :param values: non-empty collection of numeric values to average
+    :returns: the population average of the values
+    :raises ValueError: if collection is empty or contains invalid values
+    """
+```
+
+
