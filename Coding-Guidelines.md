@@ -43,8 +43,6 @@
 
 - How to check coding style? : Use code formatting tools [Pyink](https://github.com/google/pyink) by Google.
 
-- Style checker : flake8
-
 - Comments and comment style
   - Comment
     - Use comments to explain why and details that are not obvious from the code.
