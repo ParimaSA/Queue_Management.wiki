@@ -43,12 +43,23 @@
 
 - How to check coding style? : Use code formatting tools [Pyink](https://github.com/google/pyink) by Google.
 
+```
+pip install pyink
+pyink path/to/your/file.py
+```
+
 - Comments and comment style
   - Comment
     - Use comments to explain why and details that are not obvious from the code.
     - Don’t explain “what” or “how” that is evident from the code itself.
   - Docstring: Add docstring to every class and method with this format.
+  - How to check docstring: Using flake8-docstrings
+```
+pip install flake8 flake8-docstrings
+flake8 path/to/your/file.py
+```
 
+- Example docstring format
 ```
 def average(values: Collection[float|int]) -> float:
     """Compute the arithmetic average of a collection of values.
