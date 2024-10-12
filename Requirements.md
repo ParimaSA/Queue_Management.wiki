@@ -8,8 +8,8 @@
 5. Business owners can register and get verified to have their business listed on the website, allowing customers to join queues specific to their location.
 6. Verified business owners can create personalized queuing templates. They can define customer fields such as:
     - Table size (e.g., Big, Medium, Small)
-    - Service Type (e.g., Haircut, Pedicure) 
-
+    - Service Type (e.g., Haircut, Pedicure)
+and they can manage multiple separate queues based on these defined fields.
 
 
 ### Nonfunctional Requirements
