@@ -6,10 +6,9 @@
 3. Customers will receive a notification via email when their turn in queue is approaching (e.g., when there are less than 5 people ahead).
 4. Customers can view detailed information about their position queue, including the number of people ahead in the queue.
 5. Business owners can register and get verified to have their business listed on the website, allowing customers to join queues specific to their location.
-6. Verified business owners can create personalized queuing templates. They can define customer fields such as:
+6. Verified business owners can create personalized queuing templates. They can define customer fields and they can manage multiple separate queues based on these defined fields such as:
     - Table size (e.g., Big, Medium, Small)
     - Service Type (e.g., Haircut, Pedicure)
-and they can manage multiple separate queues based on these defined fields.
 
 
 ### Nonfunctional Requirements
