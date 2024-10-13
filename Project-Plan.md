@@ -68,11 +68,16 @@ Each iteration starts on Monday and ends on Sunday.
 |           | Write up inception documents. |
 |           | Create a domain model. |
 |           | Implement starter code. |
-
+|     2     |                         |
+|     3     |                         |
+|     4     |                         |  
 
 ### Milestones
 
 | Iteration | Milestone |
 |:---------:|-----------|
 |     1     | Domain model established and recorded in wiki as a UML diagram. |
+|     2     |                         |
+|     3     |                         |
+|     4     |                         |
 
