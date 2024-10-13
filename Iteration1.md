@@ -15,3 +15,6 @@ Add all the inception document and starter code, decide which feature to impleme
 |           | Create a domain model. |
 
 ### Milestones
+| Iteration | Milestone |
+|:---------:|-----------|
+|     1     | Domain model established and recorded in wiki as a UML diagram. |
