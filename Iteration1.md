@@ -7,4 +7,11 @@ Add all the inception document and starter code, decide which feature to impleme
 2. Display all the business which currently open.
 3. User will be able to join queue.
 
+### Timeline
+|   Iteration    | Major Work and Features |
+|:---------:|-------------------------|
+|     1     | Learn fundamentals of creating a web application. |
+|           | Write up inception documents. |
+|           | Create a domain model. |
+
 ### Milestones
