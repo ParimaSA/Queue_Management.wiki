@@ -62,15 +62,22 @@ Each iteration starts on Monday and ends on Sunday.
 
 ## Timeline
 
-|   Week    | Major Work and Features |
+|   Iteration    | Major Work and Features |
 |:---------:|-------------------------|
 |     1     | Learn fundamentals of creating a web application. |
 |           | Write up inception documents. |
 |           | Create a domain model. |
 |           | Implement starter code. |
-|     2     |                         |
-|     3     |                         |
-|     4     |                         |  
+|     2     | Implement home page for customer for tracking their queue. |
+|           | Implement page for business owner to add entry to queue and get the code for customer to track.|
+|           | Implement page for business owner to see all entry categorize by queue.|
+|           | Business owner can edit existing queue. |
+|     3     | Create Business profile. |
+|           | Business owner can edit their profile. |
+|           | Customer can see estimate waiting time of business that have more than 10 queues in queue history. |
+|           | Customers will receive a reminder notification when there are 5 entry ahead of them in the queue. |
+|     4     | Customers can view businesses that are currently open and see how many people are in their queue.|
+ 
 
 ### Milestones
 
