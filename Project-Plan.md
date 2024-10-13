@@ -50,7 +50,6 @@ Each iteration starts on Monday and ends on Sunday.
 
 ## Technology and Tools
 - The application is written in Python using the Django web framework.
-- React as front end.
 - GitHub for source code management, issue tracking, and automated testing.
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
@@ -71,12 +70,11 @@ Each iteration starts on Monday and ends on Sunday.
 |     2     | Implement home page for customer for tracking their queue. |
 |           | Implement page for business owner to add entry to queue and get the code for customer to track.|
 |           | Implement page for business owner to see all entry categorize by queue.|
-|           | Business owner can edit existing queue. |
 |     3     | Create Business profile. |
-|           | Business owner can edit their profile. |
-|           | Customer can see estimate waiting time of business that have more than 10 queues in queue history. |
-|           | Customers will receive a reminder notification when there are 5 entry ahead of them in the queue. |
-|     4     | Customers can view businesses that are currently open and see how many people are in their queue.|
+|           | Implement feature for business owner to edit and delete their profile. |
+|           | Implement feature for customer to see estimate waiting time of business that they join a queue. |
+|           | Implement feature for customer to receive reminder notification. |
+|     4     | Implement feature for customer to view business that currently open and the currently queue they have.|
  
 
 ### Milestones
@@ -84,7 +82,10 @@ Each iteration starts on Monday and ends on Sunday.
 | Iteration | Milestone |
 |:---------:|-----------|
 |     1     | Domain model established and recorded in wiki as a UML diagram. |
-|     2     |                         |
-|     3     |                         |
-|     4     |                         |
+|     2     | Business owner can edit existing queue. |
+|           | Customer can track their entry in a queue. |
+|     3     | Business owner can edit their profile.|
+|           | Customer can see estimate waiting time of business that have more than 10 queues in queue history. |
+|           | Customers will receive a reminder notification when there are 5 entry ahead of them in the queue. |
+|     4     | Customers can view businesses that are currently open and see how many people are in their queue. |                        |
 
