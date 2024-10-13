@@ -61,7 +61,7 @@ Each iteration starts on Monday and ends on Sunday.
 
 ## Timeline
 
-|   Iteration    | Major Work and Features |
+| Iteration | Major Work and Features |
 |:---------:|-------------------------|
 |     1     | Learn fundamentals of creating a web application. |
 |           | Write up inception documents. |
