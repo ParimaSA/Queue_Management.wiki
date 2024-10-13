@@ -6,7 +6,7 @@
 3. Customers will receive a notification via email when their turn in the queue is approaching (e.g., when there are fewer than 5 people ahead).
 4. Visitors cannot receive notifications.
 5. Both customers and visitors can view detailed information about their position in the queue, including the number of people ahead.
-6. Verified business owners can create personalized queuing templates. They can define customer fields and manage multiple separate queues based on these defined fields, such as:
+6. Business owners can create personalized queuing templates. They can define customer fields and manage multiple separate queues based on these defined fields, such as:
 Table size (e.g., Big, Medium, Small)
 Service type (e.g., Dining, Takeaway)
 7. If the business has more than 10 queues in the queue history, customers and visitors can see the estimated waiting time.
