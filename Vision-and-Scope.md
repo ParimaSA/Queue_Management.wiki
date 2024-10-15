@@ -21,8 +21,7 @@ On the other side, business owners can manage their queues and keep track of upc
 </div>
 
 ## Vision
-The main users may be customers who want to track their queue and receive reminder notifications. Additionally, business owners may want a queue system for their business that allows them to manage queues with specific settings tailored to their needs.
-
+The primary users are customers who want to track their queues and receive reminder notifications. Additionally, business owners seek a queue management system that allows them to customize settings to meet their specific needs.
 
 ## Alternative Solutions
 1. QueQ: This mobile application allows users to book a queue for their places. In order for user to book a queue, they need to download an app.
