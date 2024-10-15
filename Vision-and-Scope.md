@@ -31,7 +31,7 @@ The main users may be customers who want to track their queue and receive remind
 ## Major Features
 **Major Features for Customer**
 1. Customers can join a queue and track its status on the website.
-2. Customers will receive a notification when their queue is almost up.
+2. Customers will receive a notification via email when their turn in the queue is approaching (e.g., when there are fewer than 5 people ahead).
 3. Customers will be able to view information about their queue, including the number of people ahead in the queue.
 
 **Major Features for Business Owner**
