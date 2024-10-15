@@ -1,6 +1,5 @@
 ## Vision and Scope
-Author:  Parima Sangsirakoup   
-Revised: 29-09-2024
+Revised: 13-10-2024
 
 ## Background
 
