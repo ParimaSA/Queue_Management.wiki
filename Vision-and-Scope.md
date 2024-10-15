@@ -35,8 +35,9 @@ The main users may be customers who want to track their queue and receive remind
 3. Customers will be able to view information about their queue, including the number of people ahead in the queue.
 
 **Major Features for Business Owner**
-1. They can be verified and have their business on our website for other customers to appoint the queue.
-2. They can have personalized templates for their own business queuing system.
+1. Business owners can register on the website and set up various fields for their business to manage queues. They can define different types of queues, such as Big Table, Medium Table, and Small Table.
+2. Business owners can add a queue field, such as Counter Bar, and edit it at any time.
+3. Business owners can create a queue for customers, and after the queue is set up, the website will generate a tracking number. The business owner can then provide this tracking number to the customer for queue tracking.
 
 ## Optional Features For Staged Release
 
