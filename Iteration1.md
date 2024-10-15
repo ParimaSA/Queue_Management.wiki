@@ -2,9 +2,6 @@
 
 Add all the inception document and starter code, decide which feature to implement in the next iteration.
 
-### Features
-1. User will be able to login, logout and signup.
-
 ### Timeline
 |   Iteration    | Major Work and Features |
 |:---------:|-------------------------|
