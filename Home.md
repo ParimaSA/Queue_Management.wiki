@@ -1,13 +1,14 @@
 ## Queue Management
 |       Document       |  Description  |
 |----------------------|---------------|
-| [[Vision and Scope]] |               |
-| [[Project Plan]]     |               |
-| [[Requirements]]     |               |
-| [[Domain Model]]     |               |
-| [[User Story]]       |               |
-| [Proposal](https://docs.google.com/document/d/18zReyEUUIP7rvzeg0dn7ZCFGFE2xjXlseVjiRJwhHgs/edit)| |
+| [[Vision and Scope]] | overall goals and objectives of the project|
+| [[Project Plan]]     | plan of this project including a detailed on how the project will be executed  |
+| [[Requirements]]     | functional and non-functional requirements of this application                 |
+| [[Domain Model]]     | provide domain models of all iterations                                        |
+| [[User Story]]       | descriptions of features from an end-user perspective                          |
+| [Proposal](https://docs.google.com/document/d/18zReyEUUIP7rvzeg0dn7ZCFGFE2xjXlseVjiRJwhHgs/edit)| proposal document of this project |
 
 
 ### Iteration
 - [[Iteration1]]
+- [[Iteration2]]
