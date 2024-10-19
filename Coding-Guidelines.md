@@ -23,6 +23,7 @@
 | Function/Method | Use snake_case      | add_queue, get_reservation      |
 |      Class      | Use PascalCase      | QueueManager, Reservation       |
 |     Constant    | Use ALL_CAPS        | MAX_QUEUES, DEFAULT_TIMEOUT     |
+|     Branch      | Use kebab-case      | iteration-1-home, iteration-2-reserve-queue|
 
 - Handling Exceptions
   - When user try to go to page that does not exist, return HttpResponse404.
