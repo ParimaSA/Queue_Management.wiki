@@ -2,14 +2,16 @@
 
 ### Functional Requirements
 1. Customers can join a queue and track its status on the website.
+   - When customers arrive at the store, the staff will assign them a queue.
+   - The staff will assign a queue and provide a tracking code to the customers.
+   - Customers will enter the tracking code on the website.
 2. Customers can cancel their queue.
-3. Customers will receive a notification via email when their turn in the queue is approaching (e.g., when there are fewer than 5 people ahead).
-4. Visitors cannot receive notifications.
-5. Both customers and visitors can view detailed information about their position in the queue, including the number of people ahead.
-6. Business owners can create personalized queuing templates. They can define customer fields and manage multiple separate queues based on these defined fields, such as:
+3. Customers will receive a notification via email when their turn in the queue is approaching (e.g., when there are fewer than 5 people ahead). Visitors cannot receive notifications but can view their queue.
+4. Both customers and visitors can view detailed information about their position in the queue, including the number of people ahead.
+5. Business owners can create personalized queuing templates. They can define customer fields and manage multiple separate queues based on these defined fields, such as:
 Table size (e.g., Big, Medium, Small)
 Service type (e.g., Dining, Takeaway)
-7. If the business has more than 10 queues in the queue history, customers and visitors can see the estimated waiting time.
+6. If the business has more than 10 queues in the queue history, customers and visitors can see the estimated waiting time.
 
 ### Nonfunctional Requirements
 1. Technology Stack:
