@@ -21,3 +21,25 @@
 - Update the model (Team).
 - Improve login and URL paths (Team).
 - Add Domain model to Wiki.
+
+
+# Iteration 2
+
+### What Went Well
+- Successfully separate customer and business app.
+- More Frequent push work into Github.
+
+### What Went Wrong
+- No sprint planning and retrospective report.
+- No UML class diagram.
+- We did function based in ```views.py```
+
+### What Could Be Improved
+- Separate backend and frontend
+- Change to class based.
+- Separate of concern.
+
+### Action Items
+- Add sprint planning retrospective report to Wiki. (Team)
+- Add UML class diagram. (Team)
+- Integrate to use Django Ninja API and next.js for better performance.
