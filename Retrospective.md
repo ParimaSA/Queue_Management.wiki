@@ -42,4 +42,4 @@
 ### Action Items
 - Add sprint planning retrospective report to Wiki. (Team)
 - Add UML class diagram. (Team)
-- Integrate to use Django Ninja API and next.js for better performance.
+- Integrate to use Django Ninja API and next.js for better performance. (Team)
