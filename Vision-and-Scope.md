@@ -44,11 +44,13 @@ The primary users are customers who want to track their queues and receive remin
 ## Optional Features For Staged Release
 
 These features will not be in the initial release, but may be added to future releases.
-- Support for image uploads, such as customer profiles, business profiles, or business logos.
-- OAuth login for external accounts (e.g., Google).
+1. Support for image uploads, such as customer profiles, business profiles, or business logos.
+2. OAuth login for external accounts (e.g., Google).
 
 
 ## Features Not To Be Implemented
+1. SMS Notification
+2. A separate mobile app for iOS and Android is not included; the platform will be web-based only.
 
 
 ## References
