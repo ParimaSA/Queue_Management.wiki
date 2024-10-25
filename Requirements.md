@@ -16,7 +16,9 @@
 ### Nonfunctional Requirements
 1. Technology Stack:
     - The system is developed using Python (version 3.11 or higher) as the primary programming language to maintain.
-    - The system use the Django web framework (version 5.11 or higher) for building the web application, ensuring a secure, scalable, and modular architecture.
+    - The system use the Django web framework (version 5.11 or higher) along with Django Ninja Api for building the web application, ensuring a secure, scalable, and modular architecture.
+    - The frontend is coded in TypeScript using Next.js to provide a user experience that is highly interactive, performant, and modern.
+
 2. Portability:
     - The system should work on different operating systems without requiring changes. It must be easy to install and run on Windows, Linux, and macOS.
 3. Cross-Platform Compatibility:
