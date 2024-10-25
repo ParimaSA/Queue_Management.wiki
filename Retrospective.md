@@ -1,4 +1,4 @@
-## Iteration 1
+# Iteration 1
 
 ### What Went Well
 - Planning and tasks for each member were clear and realistic, leading to task completion ahead of schedule.
