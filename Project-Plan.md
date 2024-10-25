@@ -1,6 +1,6 @@
 ## Project Plan 
 
-Revised: 13-10-2024
+Revised: 25-10-2024
 
 ## Statement of Work
 
@@ -49,11 +49,12 @@ Each iteration starts on Monday and ends on Sunday.
 - Weekly meeting with TA.
 
 ## Technology and Tools
-- The application is written in Python using the Django web framework.
+- Backend: The application is built in Python using the Django web framework
+- Frontend: The UI is developed in TypeScript using the Next.js framework
 - GitHub for source code management, issue tracking, and automated testing.
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
-- Pycharm IDE for coding and running tests.
+- Pycharm IDE and Visual Studio Code for coding and running tests.
 - Line application for meetings between members.
 
 ## Major Deliverables
