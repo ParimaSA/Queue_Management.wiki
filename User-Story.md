@@ -1,5 +1,3 @@
-## User Story
-
 ### User Story for Restaurant
 ID | User Story | Acceptance Criteria |
 -- | -----------| -------------------- |
