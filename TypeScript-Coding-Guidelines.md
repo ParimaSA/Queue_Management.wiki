@@ -19,3 +19,5 @@
 |Indentation|2 spaces per indentation level.|
 |Line Length|Max 90 characters per line.|
 |Blank Line|- Two blank lines before top-level declarations (e.g., classes, functions).<br> - One blank line between methods within classes or functions.<br> - One blank line at the end of each file.| 
+
+
