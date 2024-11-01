@@ -49,7 +49,7 @@ Each iteration starts on Monday and ends on Sunday.
 - Weekly meeting with TA.
 
 ## Technology and Tools
-- Backend: The application is built in Python using the Django web framework
+- Backend: The application is built in Python using the Django web framework with Django Ninja Extra.
 - Frontend: The UI is developed in TypeScript using the Next.js framework
 - GitHub for source code management, issue tracking, and automated testing.
 - Github Wiki for project documents.
