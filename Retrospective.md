@@ -59,4 +59,4 @@
 - Increase communication and coordination within the team.
 
 ### Action Items
-- Migrate changes from the separate repository to the main repository.
+- Migrate changes from the separate repository to the main repository. (Team)
