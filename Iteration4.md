@@ -4,7 +4,7 @@
 
 | Iteration | Major Work and Features |
 |:---------:|-------------------------|
-|     4     | Create QR-code for customer |
+|     4     | Create QR code for customer |
 
  
 
