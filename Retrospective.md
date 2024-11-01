@@ -48,8 +48,8 @@
 # Iteration 3
 
 ### What Went Well
-- Learned gained knowledge from Django Ninja.
-- Learned gained knowledge from Next.js.
+- Learned and gained knowledge from Django Ninja.
+- Learned and gained knowledge from Next.js.
 - Drafted the transition to Django Ninja and Next.js in a separate repository to prevent conflicts and issues.
 
 ### What Went Wrong
