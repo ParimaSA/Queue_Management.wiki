@@ -1,7 +1,9 @@
 ## Example
 
+```
 ### Description
 A new starter code, separating front-end and back-end. I have created project in back-end using Django Ninja with the same model and main API. In front-end I created new project using Next.js.
+
 ### Checklist:
 - [ ] Seperate folder and create new project
 - [ ] Add requirements.txt file for django
@@ -14,3 +16,4 @@ A new starter code, separating front-end and back-end. I have created project in
 - [ ] New feature
 - [ ] Documentation update
 - [ ] Other (please specify)
+```
