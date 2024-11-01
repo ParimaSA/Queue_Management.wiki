@@ -24,7 +24,8 @@
 |      Class      | Use PascalCase      | QueueManager, Reservation       |
 |     Constant    | Use ALL_CAPS        | MAX_QUEUES, DEFAULT_TIMEOUT     |
 |     Branch      | Use kebab-case      | iteration-1-home, iteration-2-reserve-queue|
-|     Commit    | Use full sentences for clarity.        | Add user authentication feature.     |
+|     Commit      | Use full sentences for clarity.        | Add user authentication feature.     |
+|  API Endpoints  | No verb and use hyphens |[Read this practice](https://blog.dreamfactory.com/best-practices-for-naming-rest-api-endpoints)|
 
 - Handling Exceptions
   - When user try to go to page that does not exist, return HttpResponse404.
