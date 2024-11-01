@@ -43,3 +43,20 @@
 - Add sprint planning retrospective report to Wiki. (Team)
 - Add UML class diagram. (Team)
 - Integrate to use Django Ninja API and next.js for better performance. (Team)
+
+
+# Iteration 3
+
+### What Went Well
+- Learned gained knowledge from Django Ninja.
+- Learned gained knowledge from Next.js.
+- Drafted the transition to Django Ninja and Next.js in a separate repository to prevent conflicts and issues.
+
+### What Went Wrong
+- Limited communication about dividing tasks and responsibilities.
+
+### What Could Be Improved
+- Increase communication and coordination within the team.
+
+### Action Items
+- Migrate changes from the separate repository to the main repository.
