@@ -31,15 +31,15 @@ The primary users are customers who want to track their queues and receive remin
 **Major Features for Customer**
 1. Customers can join a queue and track its status on the website.
    - When customers arrive at the store, the staff will assign them a queue.
-   - The staff will assign a queue and provide a tracking code to the customers.
-   - Customers will enter the tracking code on the website.
-2. Customers will receive a notification via email when their turn in the queue is approaching (e.g., when there are fewer than 5 people ahead).
+   - The staff will assign a queue and provide a queue ticket to the customers.
+   - Customers can scan the QR code or enter the URL for the queue tracking page on the website.
+2. Customers will receive a notification when their turn in the queue is approaching (e.g., when there are fewer than 3 people ahead).
 3. Customers will be able to view information about their queue, including the number of people ahead in the queue.
 
 **Major Features for Business Owner**
 1. Business owners can register on the website and set up various fields for their business to manage queues. They can define different types of queues, such as Big Table, Medium Table, and Small Table.
 2. Business owners can add a queue field, such as Counter Bar, and edit it at any time.
-3. Business owners can create a queue for customers, and after the queue is set up, the website will generate a tracking number. The business owner can then provide this tracking number to the customer for queue tracking.
+3. Business owners can create a queue for customers, and after the queue is set up, the website will generate a queue ticket. The business owner can then provide this queue ticket to the customer for queue tracking.
 
 ## Optional Features For Staged Release
 
@@ -51,6 +51,7 @@ These features will not be in the initial release, but may be added to future re
 ## Features Not To Be Implemented
 1. SMS Notification
 2. A separate mobile app for iOS and Android is not included; the platform will be web-based only.
+3. Text-to-Speech (TTS) functionality for calling the queue.
 
 
 ## References
