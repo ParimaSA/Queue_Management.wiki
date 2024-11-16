@@ -6,9 +6,9 @@
 |:---------:|-------------------------|
 |     4     | Implement QR code for customer |
 |          | Refactor backend code |
-|        | Implement Unit tests for API routes|
-|        | |Implement customer page with Next.js |
-|        | |Implement business page with Next.js
+|          | Implement Unit tests for API routes|
+|          | Implement customer page with Next.js |
+|          | Implement business page with Next.js |
 
  
 
