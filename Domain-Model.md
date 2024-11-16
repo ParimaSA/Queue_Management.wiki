@@ -11,5 +11,6 @@
 
 
 ### Relationships
-- An Entry (queue record) belongs to a Queue (eg. Small, Medium, Big, etc.) that belongs to the Business Object.
-- CustomerQueue will store the Customer along with their Entry object to keep track of the queues the customer is in. (the customer can join many queues).
+- Business ↔ Queue: One-to-many (One Business can have many Queues).
+- Queue ↔ Entry: One-to-many (One Queue can have many Entries).
+- Business ↔ Entry: Indirectly one-to-many.
