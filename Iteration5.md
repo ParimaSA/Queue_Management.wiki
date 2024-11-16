@@ -4,9 +4,9 @@
 
 | Iteration | Major Work and Features |
 |:---------:|-------------------------|
-|     5     | OAuth for business owner. |
-|           | User notifications alerting them of their queue entry. |
-|           | Statistics for business owner on Profile page. |
+|     5     | Implement OAuth for business owner. |
+|           | Implement user notifications alerting them of their queue entry. |
+|           | Implement statistics for business owner on Profile page. |
 |           |  |
  
 
