@@ -3,15 +3,15 @@
 - Use descriptive `PascalCase` for file names (e.g., `EditQueue.tsx`, `AddQueue.tsx`).
 
 ### Variable, Function, Class Naming:
-- **Variable:** Use `camelCase` (e.g., `queueNumber`, `queueID`).
-- **Function/Method:** Use `camelCase` (e.g., `addQueue`, `addEntry`).
-- **Class:** Use `PascalCase` (e.g., `BusinessPage`).
+- **Variable:** Use camelCase (e.g., queueNumber, queueID).
+- **Function/Method:** Use camelCase (e.g., addQueue, addEntry).
+- **Class:** Use PascalCase (e.g., BusinessPage).
 
 ### Branch Naming:
-- Use `kebab-case` (e.g., `iteration-1-home`, `iteration-2-reserve-queue`).
+- Use kebab-case (e.g., iteration-1-home, iteration-2-reserve-queue).
 
 ### Commit Messages:
-- Use full sentences for clarity (e.g., `Add user authentication feature`).
+- Use full sentences for clarity (e.g., Add user authentication feature).
 
 ## Code Formatting Rules
 | **Rule** | **Description** |
