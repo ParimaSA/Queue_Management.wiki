@@ -76,6 +76,7 @@
 
 ### Action Items
 - Document the integration process for Django Ninja and Next.js to assist future iterations. (Team)
+- Implement Typescript coding guidelines.
 
 
 # Iteration 5
