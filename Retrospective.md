@@ -60,3 +60,35 @@
 
 ### Action Items
 - Migrate changes from the separate repository to the main repository. (Team)
+
+
+# Iteration 4
+
+### What Went Well
+- Applied the knowledge gained from iteration 3 by transitioning to Django Ninja with Next.js.
+- Created a pull request template and consistently used it to make pull requests more descriptive.
+
+### What Went Wrong
+- Progress was slower than in the previous iteration because we are still beginners with Django Ninja and Next.js.
+
+### What Could Be Improved
+- Focus on learning more and aim to work at a pace that meets expectations
+
+### Action Items
+- Document the integration process for Django Ninja and Next.js to assist future iterations. (Team)
+
+
+# Iteration 5
+
+### What Went Well
+- Collaborate and brainstorm to implement more features that effectively address user needs.
+
+### What Went Wrong
+- A collaborator asked for help and allowed others to make changes in her branch, which led to conflicting commits and branch conflicts.
+
+### What Could Be Improved
+- Communicate clearly and ensure everyone has a shared understanding to avoid problems.
+
+### Action Items
+- Prepare for the Demo 1 presentation. (Team)
+- Add and enhance features (e.g., create a direct print path for business owners to print queue tickets easily).
