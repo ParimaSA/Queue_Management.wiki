@@ -93,3 +93,19 @@
 ### Action Items
 - Prepare for the Demo 1 presentation. (Team)
 - Add and enhance features (e.g., create a direct print path for business owners to print queue tickets easily).
+
+
+# Iteration 6
+
+### What Went Well
+- 
+
+### What Went Wrong
+- Delays in completing tasks and merging the iteration 6 branch into the main branch.
+
+### What Could Be Improved
+- Better planning and more effective communication within the team.
+
+### Action Items
+- Merge all changes from iteration 6 into the main branch. (Team)
+- Deploy the application. (Team)
