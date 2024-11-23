@@ -98,7 +98,7 @@
 # Iteration 6
 
 ### What Went Well
-- 
+- Develop and integrate additional features that better cater to user needs.
 
 ### What Went Wrong
 - Delays in completing tasks and merging the iteration 6 branch into the main branch.
