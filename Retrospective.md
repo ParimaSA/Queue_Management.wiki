@@ -109,3 +109,21 @@
 ### Action Items
 - Merge all changes from iteration 6 into the main branch. (Team)
 - Deploy the application. (Team)
+
+
+# Iteration 7
+
+### What Went Well
+- We focused more on understanding the users' actual needs, leading to the implementation of features that add real value. For example, we added more graphs to help business owners make data-driven decisions.
+- Observing real-world business operations provided practical insights that guided the creation of queue templates for various business types, such as restaurants.
+
+### What Went Wrong
+- Adding new features introduced bugs, which required significant time to resolve, delaying progress.
+
+### What Could Be Improved
+- Conduct more thorough testing during development to identify potential issues earlier.
+
+### Action Items
+- Make statistical graphs more accurate and useful.
+- Create and complete queue templates for different businesses.
+- Work better as a team. (Team)
