@@ -16,4 +16,10 @@ ID | User Story | Acceptance Criteria |
 2 | As a patient with a busy schedule, I want to check into the hospital queue online to reduce my waiting time at the hospital.|Patients can check into the hospital queue remotely through an online website.|
 3 | As a hospital patient, I want to receive a text message when it’s my turn, so I can arrive just in time and avoid unnecessary waiting.|The system sends an email message when the patient’s turn is approaching.|
 
+### User Story for Airport
+ID | User Story | Acceptance Criteria |
+-- | -----------| -------------------- |
+1 | As a traveler with luggage, I want to track the status of my checked baggage so that I know when to collect it after landing.| Passengers can track their checked baggage status. |
+2 | As a passenger going through security check, I want to know the expected wait time so that I can plan to reach the gate on time. | The system displays real-time estimated wait times for security checks.|
+
 </div>
