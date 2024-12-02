@@ -1,5 +1,3 @@
-## Requirements
-
 ## Functional Requirements
 ### 1. Queue Management for Customers  
 - **Join and Track Queues**  
