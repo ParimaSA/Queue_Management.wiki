@@ -1,5 +1,5 @@
 ## Vision and Scope
-Revised: 25-10-2024
+Revised: 2-12-2024
 
 ## Background
 
