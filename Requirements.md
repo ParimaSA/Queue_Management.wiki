@@ -17,7 +17,7 @@
   - Business owners can create and manage queues using personalized templates.  
   - Custom fields can be defined for customer categorization, such as:  
     - Table size (e.g., Big, Medium, Small).  
-    - Service type (e.g., Dining, Takeaway).  
+    - Service type (e.g., Dine-in, Takeaway).  
 - **Predefined Templates**  
   - Available templates include common industries such as:  
     - Restaurant  
