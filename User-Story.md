@@ -22,4 +22,10 @@ ID | User Story | Acceptance Criteria |
 1 | As a traveler with luggage, I want to track the status of my checked baggage so that I know when to collect it after landing.| Passengers can track their checked baggage status. |
 2 | As a passenger going through security check, I want to know the expected wait time so that I can plan to reach the gate on time. | The system displays real-time estimated wait times for security checks.|
 
+### User Story for Bank
+ID | User Story | Acceptance Criteria |
+-- | -----------| -------------------- |
+1 |As a customer visiting the bank, I want to receive a queue ticket and view my position in real-time so that I can estimate my wait time.| The queue management system displays the current position and estimated wait time on an app. |
+2 | As a bank manager, I want to track queue statistics and performance metrics so that I can optimize staff allocation. | The system provides real-time analytics on queue lengths, average wait times, and counter performance.|
+
 </div>
