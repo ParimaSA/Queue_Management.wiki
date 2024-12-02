@@ -14,3 +14,16 @@
 - Business ↔ Queue: One-to-many (One Business can have many Queues).
 - Queue ↔ Entry: One-to-many (One Queue can have many Entries).
 - Business ↔ Entry: Indirectly one-to-many.
+
+### Description
+- **Business**
+  - **Attributes**: name, open_time, close_time, image
+  - **Role**: Represents the organization using the queue management system.
+
+- **Queue**
+  - **Attributes**: name, prefix, estimated_time
+  - **Role**: Represents a line of service or waiting list. Connects to entries and tracks their progress.
+
+- **Entry**
+  - **Attributes**: name, business, tracking_code, time_in, time_out, status
+  - **Role**: Represents a customer's participation in a queue.
