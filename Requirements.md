@@ -1,19 +1,42 @@
 ## Requirements
 
-### Functional Requirements
-1. Customers can join a queue and track its status on the website.
-   - When customers arrive at the store, the staff will assign them a queue.
-   - The staff will assign a queue and provide a queue ticket to the customers.
-   - Customers will enter the tracking code on the website.
-2. Customers can cancel their queue.
-3. Customers will receive a notification when their turn in the queue is approaching (e.g., when there are fewer than 3 people ahead).
-4. Customers can view detailed information about their position in the queue, including the number of people ahead.
-5. Business owners can create personalized queuing templates. They can define customer fields and manage multiple separate queues based on these defined fields, such as:
-   - Table size (e.g., Big, Medium, Small)
-   - Service type (e.g., Dining, Takeaway)
-6. If the business has more than 10 queues in the queue history, customers and visitors can see the estimated waiting time.
+## Functional Requirements
+### 1. Queue Management for Customers  
+- **Join and Track Queues**  
+  - Customers can join a queue and track their status on the website.  
+    - Staff will assign a queue to customers upon arrival at the store and provide a queue ticket.  
+    - Customers can scan the provided QR code or enter the URL to access the webpage and monitor their queue status.  
+  - Customers can view detailed information about their queue position, including:  
+    - Number of people ahead.  
+    - Estimated waiting time.  
+- **Queue Notifications**  
+  - Customers will receive notifications when their turn in the queue is near (e.g., fewer than 3 people ahead).  
+- **Cancel Queues**  
+  - Customers can cancel their queue if needed.
 
-### Nonfunctional Requirements
+### 2. Queue Management for Business Owners  
+- **Personalized Templates**  
+  - Business owners can create and manage queues using personalized templates.  
+  - Custom fields can be defined for customer categorization, such as:  
+    - Table size (e.g., Big, Medium, Small).  
+    - Service type (e.g., Dining, Takeaway).  
+- **Predefined Templates**  
+  - Available templates include common industries such as:  
+    - Restaurant  
+    - Bank  
+    - Hospital  
+- **Queue Type Limitations**  
+  - Business owners are limited to creating a maximum of 16 queue types. 
+ 
+### 3. Business Insights and Profile Management  
+- **Statistics and Charts**  
+  - Business owners can view detailed statistics and charts, such as:  
+    - Average Waiting Time by Time Slot.  
+    - Waiting Time by Day.  
+- **Profile Management**  
+  - Business owners can update and manage their profile.  
+
+## Nonfunctional Requirements
 1. Technology Stack:
     - The system is developed using Python (version 3.11 or higher) as the primary programming language to maintain.
     - The system use the Django web framework (version 5.11 or higher) along with Django Ninja Api for building the web application, ensuring a secure, scalable, and modular architecture.
