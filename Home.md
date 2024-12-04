@@ -7,7 +7,7 @@
 | [[Domain Model]]     | provide domain models of all iterations.                                       |
 | [[User Story]]       | descriptions of features from an end-user perspective.                          |
 | [Proposal](https://docs.google.com/document/d/18zReyEUUIP7rvzeg0dn7ZCFGFE2xjXlseVjiRJwhHgs/edit)| proposal document of this project. |
-| [Presentation Slide](https://www.canva.com/design/DAGYH7t79qs/dZaoWFWj7x8bspgWhZNynQ/edit?utm_content=DAGYH7t79qs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)| final presentation slide of this project. |
+| [Presentation Slide](https://www.canva.com/design/DAGYVW6WAI4/N7jWTLReQStzqKK2Zd4hEw/edit?utm_content=DAGYVW6WAI4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)| final presentation slide of this project. |
 
 
 ### Iteration
