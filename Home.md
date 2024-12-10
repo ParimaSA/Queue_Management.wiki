@@ -29,3 +29,4 @@
 - [Iteration 5](Retrospective#Iteration-5)
 - [Iteration 6](Retrospective#Iteration-6)
 - [Iteration 7](Retrospective#Iteration-7)
+- [Iteration 8](Retrospective#Iteration-8)
