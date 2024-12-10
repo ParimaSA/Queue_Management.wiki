@@ -127,3 +127,19 @@
 - Make statistical graphs more accurate and useful.
 - Create and complete queue templates for different businesses.
 - Work better as a team. (Team)
+
+# Iteration 8
+
+### What Went Well
+- We fix all the important bug from bug hunting.
+- Refactor some part of the code for more clearing.
+
+### What Went Wrong
+- Underestimate the bug to be easy to fix.
+
+### What Could Be Improved
+- Refactor code can be improved.
+
+### Action Items
+- Complete all the feature.
+- Fix the bug.
